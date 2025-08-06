@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>뮤직뱅크 - AI 작사가</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>뮤직뱅크 <span class="subtitle">AI 작사가</span></h1>
+    </header>
+    <section class="apikey-section">
+      <label for="apikey-input">Gemini API 키</label>
+      <input type="password" id="apikey-input" placeholder="API 키를 입력하세요" autocomplete="off">
+      <button id="save-apikey-btn">저장</button>
+      <span id="apikey-status"></span>
+    </section>
+    <section class="input-section">
+      <label for="topic-input">노래 주제 또는 내용</label>
+      <textarea id="topic-input" rows="3" placeholder="예: 여름 바다, 첫사랑, 우정 등"></textarea>
+      <button id="generate-btn">가사 생성</button>
+    </section>
+    <section class="output-section">
+      <h2>생성된 가사 & 스타일 <button id="copy-btn">복사</button></h2>
+      <pre id="lyrics-output"></pre>
+    </section>
+    <footer>
+      <p>Powered by Gemini & SUNO AI | © 2024 뮤직뱅크</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
